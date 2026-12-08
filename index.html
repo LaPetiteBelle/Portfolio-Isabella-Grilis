@@ -579,13 +579,13 @@
         <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
         <span>isabellagrilis</span>
         <span style="opacity:0.5; margin: 0 0 0 0.4rem; display:flex; align-items:center;"><svg viewBox="0 0 24 24" width="11" height="11" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.6-7 8-7s8 3 8 7"/></svg></span>
-        <span data-i18n="ig_stat">15.4K+</span>
+        <span id="igFollowers">16K+</span>
       </a>
     </div>
 
     <div class="location-text fade-in" style="animation-delay:0.59s; margin-top:0.8rem; text-align:center;">
       <span class="location-line">
-        <span data-i18n="location_bcn">📍 Milan</span>
+        <span data-i18n="location_bcn">📍 Amsterdam</span>
         <!-- Next stop: update the line below when known -->
         <!-- <span data-i18n="next_stop" style="opacity:0.5"> · Next stop: ___</span> -->
       </span>
@@ -664,6 +664,7 @@
       <div class="agency-card" onclick="showAgency('le-se')"><div class="agency-info"><span class="agency-city" data-i18n="Stockholm_Sweden">Stockholm, Sweden</span><span class="agency-name">Le Management</span></div><span class="agency-arrow">→</span></div>
       <div class="agency-card" onclick="showAgency('third')"><div class="agency-info"><span class="agency-city" data-i18n="Oslo_Norway">Oslo, Norway</span><span class="agency-name">3RD Management</span></div><span class="agency-arrow">→</span></div>
       <div class="agency-card" onclick="showAgency('perfect')"><div class="agency-info"><span class="agency-city" data-i18n="Lille_France">Lille, France</span><span class="agency-name">Perfect Model Management</span></div><span class="agency-arrow">→</span></div>
+      <div class="agency-card" onclick="showAgency('visage')"><div class="agency-info"><span class="agency-city" data-i18n="Zurich_Switzerland">Zurich, Switzerland</span><span class="agency-name">Visage Management</span></div><span class="agency-arrow">→</span></div>
     </div>
 
     <div class="thin-divider fade-in" style="animation-delay:1.7s; margin-top:1.8rem;"></div>
@@ -704,6 +705,7 @@
       euromodel: { name:'Euromodel', city:'Amsterdam, Netherlands', website:'https://www.euromodel.nl', portfolio:'https://www.euromodel.nl/models/201-isabella-grilis', compCard:'https://www.euromodel.nl/models/201-isabella-grilis', bookers:[{name:'Sheila Barends', title:'Owner & Head Booker', titleKey:'title_owner_head_booker', email:'Sheila@euromodel.nl'}], isMother: true },
       one:       { name:'ONE Management', city:'New York, United States', website:'https://onemanagement.com', portfolio:'https://onemanagement.com/New-York/Women/One-1/ISABELLA-GRILIS-/Portfolio', compCard:'https://onemanagement.com/New-York/Women/One-1/ISABELLA-GRILIS-/Portfolio', bookers:[{name:'Ben Garcia', title:'Senior Managing Agent', titleKey:'title_senior_managing', email:'Ben@onemanagement.com'}] },
       select:    { name:'Select Model Management', city:'Milan, Italy', website:'https://www.selectmodel.com', portfolio:'https://www.selectmodel.com/milano/model/isabella-grilis', compCard:'https://cms.selectmodel.com/api/portfolio.php?agency=milano&model=isabella-grilis&action=portfolio', bookers:[{name:'Fabio Marletta', title:'Senior Agent', titleKey:'title_senior_agent', email:'fabio@selectmodel.com'}] },
+      visage:    { name:'Visage Management', city:'Zurich, Switzerland', website:'https://www.visage.ch', portfolio:'https://visage.mediaslide.com/package/view/567/d2cffe25#book-10469', compCard:'https://visage.mediaslide.com/package/view/567/d2cffe25#book-10469', bookers:[{name:'Visage Management', title:'Bookings', titleKey:'title_bookings', email:'visage@visage.ch', phone:'+41 44 389 92 22'}] },
       nevs:      { name:'NEVS Models', city:'London, United Kingdom', website:'https://www.nevsmodels.co.uk', portfolio:'https://www.nevsmodels.co.uk/women/mainboard/2588-isabella-g', compCard:'https://www.nevsmodels.co.uk/women/mainboard/2588-isabella-g', bookers:[{name:'Lindsey Baldock', title:'Head of Women\'s', email:'lindsey@nevs.co.uk'}] },
       uniko:     { name:'Uniko Models', city:'Barcelona, Spain', website:'https://www.unikomodels.com', portfolio:'https://www.unikomodels.com/model/isabella-grilis', compCard:'https://www.unikomodels.com/model/isabella-grilis', bookers:[{name:'Patrick Staal', title:'Owner & International Bookings', titleKey:'title_owner_intl', email:'Patrick@unikomodels.com'}] },
       pma:       { name:'PMA Models', city:'Hamburg, Germany', website:'https://www.promodmodelagency.com', portfolio:'https://www.promodmodelagency.com/women/all/932-isabella-grilis', compCard:'https://www.promodmodelagency.com/women/all/932-isabella-grilis', bookers:[{name:'Negeva', title:'Booker', titleKey:'title_booker', email:'negeva@promod.org'}] },
@@ -874,7 +876,7 @@
         meas_eyes:'Eyes', meas_hair:'Hair',
         Amsterdam_Netherlands:'Amsterdam, Netherlands',
         New_York_United_States:'New York, United States',
-        Milan_Italy:'Milan, Italy', London_United_Kingdom:'London, United Kingdom',
+        Milan_Italy:'Milan, Italy', Zurich_Switzerland:'Zurich, Switzerland', London_United_Kingdom:'London, United Kingdom',
         Barcelona_Spain:'Barcelona, Spain', Hamburg_Germany:'Hamburg, Germany',
         Paris_France:'Paris, France', Lille_France:'Lille, France',
         Oslo_Norway:'Oslo, Norway',
@@ -890,9 +892,9 @@
         title_head_womens:"Head of Women's",
         title_co_founder:'Co-Founder & Head of Models',
         title_bookings:'Bookings',
-        ig_stat:'15.4K+',
+        ig_stat:'16K+',
         tt_stat:'1.7K+',
-        location_bcn:'📍 Milan',
+        location_bcn:'📍 Amsterdam',
         tagline:'international model',
       },
       es: {
@@ -905,7 +907,7 @@
         meas_eyes:'Ojos', meas_hair:'Cabello',
         Amsterdam_Netherlands:'Ámsterdam, Países Bajos',
         New_York_United_States:'Nueva York, Estados Unidos',
-        Milan_Italy:'Milán, Italia', London_United_Kingdom:'Londres, Reino Unido',
+        Milan_Italy:'Milán, Italia', Zurich_Switzerland:'Zúrich, Suiza', London_United_Kingdom:'Londres, Reino Unido',
         Barcelona_Spain:'Barcelona, España', Hamburg_Germany:'Hamburgo, Alemania',
         Paris_France:'París, Francia', Lille_France:'Lille, Francia',
         Oslo_Norway:'Oslo, Noruega',
@@ -921,9 +923,9 @@
         title_head_womens:'Directora de Mujeres',
         title_co_founder:'Co-fundador & Director de modelos',
         title_bookings:'Reservas',
-        ig_stat:'15.4K+',
+        ig_stat:'16K+',
         tt_stat:'1.7K+',
-        location_bcn:'📍 Milan',
+        location_bcn:'📍 Amsterdam',
         tagline:'modelo internacional',
       },
       fr: {
@@ -936,7 +938,7 @@
         meas_eyes:'Yeux', meas_hair:'Cheveux',
         Amsterdam_Netherlands:'Amsterdam, Pays-Bas',
         New_York_United_States:'New York, États-Unis',
-        Milan_Italy:'Milan, Italie', London_United_Kingdom:'Londres, Royaume-Uni',
+        Milan_Italy:'Milan, Italie', Zurich_Switzerland:'Zurich, Suisse', London_United_Kingdom:'Londres, Royaume-Uni',
         Barcelona_Spain:'Barcelone, Espagne', Hamburg_Germany:'Hambourg, Allemagne',
         Paris_France:'Paris, France', Lille_France:'Lille, France',
         Oslo_Norway:'Oslo, Norvège',
@@ -952,9 +954,9 @@
         title_head_womens:'Directrice des femmes',
         title_co_founder:'Co-fondateur & Directeur des modèles',
         title_bookings:'Réservations',
-        ig_stat:'15.4K+',
+        ig_stat:'16K+',
         tt_stat:'1.7K+',
-        location_bcn:'📍 Milan',
+        location_bcn:'📍 Amsterdam',
         tagline:'modèle international',
       }
     };
@@ -1058,5 +1060,16 @@
     <img id="lightbox-img" src="" alt="Isabella Grilis" onclick="event.stopPropagation()" />
     <span class="lightbox-next" onclick="event.stopPropagation(); lightboxNav(1)">›</span>
   </div>
+<script>
+// Live follower count (falls back to the static value if the API is unavailable)
+(function(){
+  var el=document.getElementById('igFollowers'); if(!el) return;
+  fetch('/api/followers').then(function(r){return r.ok?r.json():null;}).then(function(d){
+    if(!d||typeof d.followers!=='number') return;
+    var n=d.followers;
+    el.textContent = n>=1000 ? (Math.floor(n/100)/10).toFixed(1).replace(/\.0$/,'')+'K+' : String(n);
+  }).catch(function(){});
+})();
+</script>
 </body>
 </html>
